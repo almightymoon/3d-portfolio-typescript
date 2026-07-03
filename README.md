@@ -76,17 +76,22 @@ Here is the folder structure of this app.
     |-- index.css
     |-- main.tsx
     |-- styles.ts
+  |- .dockerignore
   |- .env.example
   |- .env/.env.local
   |- .gitignore
+  |- .npmrc
   |- bun.lock
+  |- docker-compose.yml
+  |- Dockerfile
   |- index.html
   |- netlify.toml
+  |- nginx.conf
+  |- package-lock.json
   |- package.json
   |- postcss.config.cjs
   |- tailwind.config.ts
   |- tsconfig.json
-  |- tsconfig.tsbuildinfo
   |- vite.config.ts
 ```
 <!--- FOLDER_STRUCTURE_END --->
